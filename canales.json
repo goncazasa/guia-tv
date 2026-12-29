@@ -878,5 +878,100 @@
   "id": "WorldPokerTour.gtv",
   "fuente": "mjh_SamsungTVPlus_fr",
   "origen": "FRBD2900001M3"
+ },
+ "Pocoyó": {
+  "id": "Pocoyo.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBC3900004ED"
+ },
+ "La Abeja Maya": {
+  "id": "LaAbejaMaya.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBD3200002V5"
+ },
+ "Arthur": {
+  "id": "Arthur.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-65a061008b6d8fe79ee1ddc9"
+ },
+ "Baby Shark TV": {
+  "id": "BabySharkTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB1700005U8"
+ },
+ "Barbie & Friends": {
+  "id": "BarbieFriends.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB1900006O6"
+ },
+ "He-Man": {
+  "id": "HeMan.gtv",
+  "fuente": "mjh_PlutoTV_gb",
+  "origen": "677fb3691da79bfe4fb1ab37"
+ },
+ "Teletubbies": {
+  "id": "Teletubbies.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2400007FA"
+ },
+ "The Wiggles": {
+  "id": "TheWiggles.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-68e0371d8bbd79d66c631ab2"
+ },
+ "Yu-Gi-Oh!": {
+  "id": "YuGiOh.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB1300002DM"
+ },
+ "Beyblade": {
+  "id": "Beyblade.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR1400001VU"
+ },
+ "Caillou": {
+  "id": "Caillou.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR4800002NE"
+ },
+ "H2O & Friends": {
+  "id": "H2OFriends.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR1200003GR"
+ },
+ "Pingu": {
+  "id": "Pingu.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR2100002YW"
+ },
+ "Señal Colombia": {
+  "id": "SenalColombia.gtv",
+  "fuente": "SV1",
+  "origen": "Canal.Señal.Colombia.sv"
+ },
+ "TN23 (Guatemala)": {
+  "id": "TN23Guatemala.gtv",
+  "fuente": "SV1",
+  "origen": "Canal.TN23.sv"
+ },
+ "Paraguay TV": {
+  "id": "ParaguayTV.gtv",
+  "fuente": "SV1",
+  "origen": "Canal.Paraguay.TV.sv"
+ },
+ "NBC News NOW": {
+  "id": "NBCNewsNOW.gtv",
+  "fuente": "PLEX1",
+  "origen": "plex.tv.NBC.News.NOW.plex"
+ },
+ "Scripps News": {
+  "id": "ScrippsNews.gtv",
+  "fuente": "US2",
+  "origen": "Scripps.News.us2"
+ },
+ "CBC News": {
+  "id": "CBCNews.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-64c91830ea7db2f52688c52c"
  }
 }
