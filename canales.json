@@ -779,11 +779,6 @@
   "fuente": "mjh_SamsungTVPlus_fr",
   "origen": "FR4600001FK"
  },
- "BBC Earth": {
-  "id": "BBCEarth.gtv",
-  "fuente": "mjh_SamsungTVPlus_fr",
-  "origen": "FR3200001NQ"
- },
  "Crime Scene TV France": {
   "id": "CrimeSceneTVFrance.gtv",
   "fuente": "RAKUTEN1",
@@ -973,5 +968,190 @@
   "id": "CBCNews.gtv",
   "fuente": "mjh_Plex_gb",
   "origen": "64305451fc3be5947773c339-64c91830ea7db2f52688c52c"
+ },
+ "BBC Earth France": {
+  "id": "BBCEarthFrance.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR3200001NQ"
+ },
+ "Cines Verdi": {
+  "id": "CinesVerdi.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBC2700011AZ"
+ },
+ "Cine Feel Good Verdi": {
+  "id": "CineFeelGoodVerdi.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBC2700012RP"
+ },
+ "Runtime Acción": {
+  "id": "RuntimeAccion.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBD80000288"
+ },
+ "Runtime Comedia": {
+  "id": "RuntimeComedia.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBD8000033W"
+ },
+ "Runtime Crimen": {
+  "id": "RuntimeCrimen.gtv",
+  "fuente": "mjh_Plex_es",
+  "origen": "643054b1fc3be59477853717-66840a26cd6f1d3940941155"
+ },
+ "Runtime Romance": {
+  "id": "RuntimeRomance.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBD800004KU"
+ },
+ "Acción+": {
+  "id": "Accion.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES1300002TA"
+ },
+ "Cine Español - Rakuten TV": {
+  "id": "CineEspanolRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES3000008O8"
+ },
+ "Pelis Top - Rakuten TV": {
+  "id": "PelisTopRakutenTV.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "ES:.Pelis.Top.-.Rakuten.TV.be"
+ },
+ "Películas de Acción - Rakuten TV": {
+  "id": "PeliculasdeAccionRakutenTV.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "ES:.Películas.de.Acción.-.Rakuten.TV.be"
+ },
+ "Películas de Drama - Rakuten TV": {
+  "id": "PeliculasdeDramaRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES2600003UM"
+ },
+ "Películas Románticas - Rakuten TV": {
+  "id": "PeliculasRomanticasRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES2600012C9"
+ },
+ "Comedia - Rakuten TV": {
+  "id": "ComediaRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES260000700"
+ },
+ "Sci-fi - Rakuten TV España": {
+  "id": "ScifiRakutenTVEspana.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES500004NO"
+ },
+ "Thrillers - Rakuten TV España": {
+  "id": "ThrillersRakutenTVEspana.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES4100002WB"
+ },
+ "Sony One | Hits Comedia": {
+  "id": "SonyOneHitsComedia.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES300007KS"
+ },
+ "Sony One | Hits Acción": {
+  "id": "SonyOneHitsAccion.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES300006QJ"
+ },
+ "Sony One | Series Comedia": {
+  "id": "SonyOneSeriesComedia.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES30000145"
+ },
+ "Sony One | Éxitos": {
+  "id": "SonyOneExitos.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES300003D4"
+ },
+ "Sony One | Shark Tank": {
+  "id": "SonyOneSharkTank.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES300004C9"
+ },
+ "Runtime Series": {
+  "id": "RuntimeSeries.gtv",
+  "fuente": "mjh_Plex_es",
+  "origen": "643054b1fc3be59477853717-6684011fcd6f1d394094114d"
+ },
+ "Crimen - Rakuten TV": {
+  "id": "CrimenRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES2600005G9"
+ },
+ "Todo Crimen": {
+  "id": "TodoCrimen.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES1600004JV"
+ },
+ "Buen Viaje": {
+  "id": "BuenViaje.gtv",
+  "fuente": "mjh_Plex_es",
+  "origen": "643054b1fc3be59477853717-666e1624d91d13cb4c8cbb67"
+ },
+ "Viajes&Sabores": {
+  "id": "ViajesSabores.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES300033TI"
+ },
+ "1+1 Travel": {
+  "id": "11Travel.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "ES:.1+1.Travel.be"
+ },
+ "A bocados": {
+  "id": "Abocados.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "ES:.A.bocados.be"
+ },
+ "BBC Lifestyle": {
+  "id": "BBCLifestyle.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES18000040D"
+ },
+ "NatureTime": {
+  "id": "NatureTime.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBA22000102A"
+ },
+ "BBC Earth": {
+  "id": "BBCEarth.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES3200001F1"
+ },
+ "Historia y Vida": {
+  "id": "HistoriayVida.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES12000024R"
+ },
+ "Crimen&Historia": {
+  "id": "CrimenHistoria.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES33000025N"
+ },
+ "Royalworld - Nobleza y Dinastias": {
+  "id": "RoyalworldNoblezayDinastias.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBD1400003QN"
+ },
+ "TVE Internacional Europa": {
+  "id": "TVE_INTER.TV",
+  "fuente": "tdt",
+  "origen": "TVE_INTER.TV"
+ },
+ "INTRAVEL": {
+  "id": "INTRAVEL.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB400003BM"
+ },
+ "INWILD": {
+  "id": "INWILD.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA220000751"
  }
 }
