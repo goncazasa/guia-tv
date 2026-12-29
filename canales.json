@@ -1,0 +1,882 @@
+{
+ "La 1": {
+  "id": "La1.TV",
+  "fuente": "tdt",
+  "origen": "La1.TV"
+ },
+ "La 2": {
+  "id": "La2.TV",
+  "fuente": "tdt",
+  "origen": "La2.TV"
+ },
+ "TRECE": {
+  "id": "13.TV",
+  "fuente": "tdt",
+  "origen": "13.TV"
+ },
+ "BOM Cine": {
+  "id": "BOM.TV",
+  "fuente": "tdt",
+  "origen": "BOM.TV"
+ },
+ "Squirrel": {
+  "id": "Squirrel.TV",
+  "fuente": "tdt",
+  "origen": "Squirrel.TV"
+ },
+ "Squirrel Dos": {
+  "id": "Squirrel2.TV",
+  "fuente": "tdt",
+  "origen": "Squirrel2.TV"
+ },
+ "El Toro TV": {
+  "id": "ElToroTV.TV",
+  "fuente": "tdt",
+  "origen": "ElToroTV.TV"
+ },
+ "Clan": {
+  "id": "Clan.TV",
+  "fuente": "tdt",
+  "origen": "Clan.TV"
+ },
+ "Telemadrid": {
+  "id": "Telemadrid.TV",
+  "fuente": "tdt",
+  "origen": "Telemadrid.TV"
+ },
+ "Canal Sur Andalucía": {
+  "id": "CanalSurA.TV",
+  "fuente": "tdt",
+  "origen": "CanalSurA.TV"
+ },
+ "ETB 2": {
+  "id": "ETB2.TV",
+  "fuente": "tdt",
+  "origen": "ETB2.TV"
+ },
+ "Canal Extremadura": {
+  "id": "Extremadura.TV",
+  "fuente": "tdt",
+  "origen": "Extremadura.TV"
+ },
+ "TV Canaria": {
+  "id": "Canarias.TV",
+  "fuente": "tdt",
+  "origen": "Canarias.TV"
+ },
+ "24h Canarias": {
+  "id": "24H_CAN.TV",
+  "fuente": "tdt",
+  "origen": "24H_CAN.TV"
+ },
+ "La 1 Canarias": {
+  "id": "La1_CAN.TV",
+  "fuente": "tdt",
+  "origen": "La1_CAN.TV"
+ },
+ "La 2 Canarias": {
+  "id": "La2_CAN.TV",
+  "fuente": "tdt",
+  "origen": "La2_CAN.TV"
+ },
+ "24h": {
+  "id": "24Horas.TV",
+  "fuente": "tdt",
+  "origen": "24Horas.TV"
+ },
+ "El País": {
+  "id": "ElPais.TV",
+  "fuente": "tdt",
+  "origen": "ElPais.TV"
+ },
+ "Negocios TV": {
+  "id": "Negocios.TV",
+  "fuente": "tdt",
+  "origen": "Negocios.TV"
+ },
+ "France 24 Español": {
+  "id": "France24.TV",
+  "fuente": "tdt",
+  "origen": "France24.TV"
+ },
+ "CNN en Español": {
+  "id": "CNNenEspanol.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES34000039I"
+ },
+ "Euronews Español": {
+  "id": "Euronews.TV",
+  "fuente": "tdt",
+  "origen": "Euronews.TV"
+ },
+ "CGTN Español": {
+  "id": "CGTNEspanol.gtv",
+  "fuente": "ES1",
+  "origen": "CGTN.Español.es"
+ },
+ "BBC Series": {
+  "id": "BBCSeries.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES2900001DQ"
+ },
+ "Cine Friki": {
+  "id": "CineFriki.gtv",
+  "fuente": "ES1",
+  "origen": "Cine.Friki.es"
+ },
+ "Cine Western": {
+  "id": "CineWestern.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ES2300005G7"
+ },
+ "RTVE Somos Cine": {
+  "id": "RTVE_SomosCine.TV",
+  "fuente": "tdt",
+  "origen": "RTVE_SomosCine.TV"
+ },
+ "Star TVE": {
+  "id": "TVE_STAR.TV",
+  "fuente": "tdt",
+  "origen": "TVE_STAR.TV"
+ },
+ "Todo Novelas": {
+  "id": "TodoNovelas.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBC43000013T"
+ },
+ "wedotv Amor": {
+  "id": "wedotvAmor.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "ES:.wedotv.Amor.be"
+ },
+ "Barça 24H (Top Barça)": {
+  "id": "Top_Barça.TV",
+  "fuente": "tdt",
+  "origen": "Top_Barça.TV"
+ },
+ "FIFA+ Español": {
+  "id": "FIFAEspanol.gtv",
+  "fuente": "mjh_SamsungTVPlus_es",
+  "origen": "ESBC2700009B4"
+ },
+ "Teledeporte": {
+  "id": "TDP.TV",
+  "fuente": "tdt",
+  "origen": "TDP.TV"
+ },
+ "¡HOLA! Play": {
+  "id": "HOLA_Play.TV",
+  "fuente": "tdt",
+  "origen": "HOLA_Play.TV"
+ },
+ "RTVE Cocina": {
+  "id": "RTVE_Cocina.TV",
+  "fuente": "tdt",
+  "origen": "RTVE_Cocina.TV"
+ },
+ "ABC News Live (US)": {
+  "id": "ABCNewsLiveUS.gtv",
+  "fuente": "US2",
+  "origen": "ABC.News.Live.us2"
+ },
+ "Africanews English": {
+  "id": "AfricanewsEnglish.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.Africanews.be"
+ },
+ "Al Jazeera English": {
+  "id": "AlJazeeraEnglish.gtv",
+  "fuente": "UK1",
+  "origen": "Al.Jazeera.HD.uk"
+ },
+ "Arirang TV": {
+  "id": "ArirangTV.gtv",
+  "fuente": "UK1",
+  "origen": "Arirang.TV.HD.uk"
+ },
+ "BBC News": {
+  "id": "BBCNews.gtv",
+  "fuente": "UK1",
+  "origen": "BBC.NEWS.HD.uk"
+ },
+ "Bloomberg Originals": {
+  "id": "BloombergOriginals.gtv",
+  "fuente": "PLEX1",
+  "origen": "plex.tv.Bloomberg.Originals.plex"
+ },
+ "Bloomberg TV Europe": {
+  "id": "BloombergTVEurope.gtv",
+  "fuente": "UK1",
+  "origen": "Bloomberg.HD.uk"
+ },
+ "Bloomberg TV US": {
+  "id": "BloombergTVUS.gtv",
+  "fuente": "US2",
+  "origen": "Bloomberg.HD.us2"
+ },
+ "CBS News 24/7": {
+  "id": "CBSNews247.gtv",
+  "fuente": "mjh_PlutoTV_gb",
+  "origen": "6231eb3865be650007f59595"
+ },
+ "DW English": {
+  "id": "DWEnglish.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.DW.be"
+ },
+ "Euronews English": {
+  "id": "EuronewsEnglish.gtv",
+  "fuente": "UK1",
+  "origen": "Euronews.uk"
+ },
+ "France 24 English": {
+  "id": "France24English.gtv",
+  "fuente": "UK1",
+  "origen": "FRANCE.24.HD.uk"
+ },
+ "GB News": {
+  "id": "GBNews.gtv",
+  "fuente": "UK1",
+  "origen": "GB.News.HD.uk"
+ },
+ "NHK World": {
+  "id": "NHKWorld.gtv",
+  "fuente": "UK1",
+  "origen": "NHK.World.HD.uk"
+ },
+ "Reuters TV": {
+  "id": "ReutersTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD4900001RG"
+ },
+ "TRT World": {
+  "id": "TRTWorld.gtv",
+  "fuente": "UK1",
+  "origen": "TRT.World.HD.uk"
+ },
+ "Dragons’ Den": {
+  "id": "DragonsDen.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-6920db3650fe592fd6d5b7d5"
+ },
+ "8 Out of 10 Cats": {
+  "id": "8Outof10Cats.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB1800002FA"
+ },
+ "Hot Ones": {
+  "id": "HotOnes.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB4600001W9"
+ },
+ "That Peter Crouch Podcast": {
+  "id": "ThatPeterCrouchPodcast.gtv",
+  "fuente": "mjh_PlutoTV_gb",
+  "origen": "69b91797611b4a9fce103037"
+ },
+ "The Graham Norton Show": {
+  "id": "TheGrahamNortonShow.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB4000027F"
+ },
+ "Action Movies - Rakuten TV": {
+  "id": "ActionMoviesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2600015OS"
+ },
+ "Comedy Movies - Rakuten TV": {
+  "id": "ComedyMoviesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2600020OP"
+ },
+ "Drama Movies - Rakuten TV": {
+  "id": "DramaMoviesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2600012R3"
+ },
+ "FilmRise Free Movies": {
+  "id": "FilmRiseFreeMovies.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-65e9d0ad8fe4ef7053c3c86b"
+ },
+ "Free Movies +": {
+  "id": "FreeMovies.gtv",
+  "fuente": "PLEX1",
+  "origen": "plex.tv.Free.Movies.Plus.plex"
+ },
+ "GREAT! movies": {
+  "id": "GREATmovies.gtv",
+  "fuente": "UK1",
+  "origen": "GREAT!.movies.uk"
+ },
+ "Great! Mystery": {
+  "id": "GreatMystery.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3000370X"
+ },
+ "GREAT! romance": {
+  "id": "GREATromance.gtv",
+  "fuente": "UK1",
+  "origen": "GREAT!.romance.uk"
+ },
+ "MovieSphere UK": {
+  "id": "MovieSphereUK.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA33000557H"
+ },
+ "MyTime Movie Network": {
+  "id": "MyTimeMovieNetwork.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA3300059BU"
+ },
+ "Romance Movies - Rakuten TV": {
+  "id": "RomanceMoviesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2600014LQ"
+ },
+ "Sci-fi - Rakuten TV": {
+  "id": "ScifiRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2600013BO"
+ },
+ "Sony One | Action HITS": {
+  "id": "SonyOneActionHITS.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3000041I"
+ },
+ "Sony One | Comedy TV": {
+  "id": "SonyOneComedyTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB300005ZR"
+ },
+ "Sony One | Faves": {
+  "id": "SonyOneFaves.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB300007J7"
+ },
+ "Sony One | Thriller TV": {
+  "id": "SonyOneThrillerTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3000061H"
+ },
+ "Thrillers - Rakuten TV": {
+  "id": "ThrillersRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB4100003VP"
+ },
+ "Top Movies - Rakuten TV": {
+  "id": "TopMoviesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB2600018PD"
+ },
+ "Universal Westerns": {
+  "id": "UniversalWesterns.gtv",
+  "fuente": "US2",
+  "origen": "Universal.Westerns.us2"
+ },
+ "wedo movies": {
+  "id": "wedomovies.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA3300050RG"
+ },
+ "Aftershock Real Crime": {
+  "id": "AftershockRealCrime.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.Aftershock.Real.Crime.be"
+ },
+ "AIR & SPACE": {
+  "id": "AIRSPACE.gtv",
+  "fuente": "US2",
+  "origen": "Air.and.Space.us2"
+ },
+ "Autentic History": {
+  "id": "AutenticHistory.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3200005SO"
+ },
+ "Autentic Travel": {
+  "id": "AutenticTravel.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3200006AZ"
+ },
+ "BBC Earth US": {
+  "id": "BBCEarthUS.gtv",
+  "fuente": "PLEX1",
+  "origen": "plex.tv.BBC.Earth.plex"
+ },
+ "Carwow": {
+  "id": "Carwow.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-6ad25b115374a1e72d134620"
+ },
+ "CGTN Documentary": {
+  "id": "CGTNDocumentary.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.CGTN.Documentary.be"
+ },
+ "Get.factual": {
+  "id": "Getfactual.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-6699937717c9985deeb74e39"
+ },
+ "Gusto TV": {
+  "id": "GustoTV.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.Gusto.TV.be"
+ },
+ "History Hit": {
+  "id": "HistoryHit.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA2200005ZA"
+ },
+ "History Hunters": {
+  "id": "HistoryHunters.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB1200002ON"
+ },
+ "Love The Planet": {
+  "id": "LoveThePlanet.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD500001F5"
+ },
+ "PBS History": {
+  "id": "PBSHistory.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-65721f23b10e9d22a882bde0"
+ },
+ "Real Crime": {
+  "id": "RealCrime.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA3300061ME"
+ },
+ "Real Wild": {
+  "id": "RealWild.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBB1000005IO"
+ },
+ "Terra Mater WILD": {
+  "id": "TerraMaterWILD.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB700006X7"
+ },
+ "The Boat Show": {
+  "id": "TheBoatShow.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.The.Boat.Show.be"
+ },
+ "WaterBear": {
+  "id": "WaterBear.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBC300003UQ"
+ },
+ "Wheels & Steel": {
+  "id": "WheelsSteel.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3100002NB"
+ },
+ "WildEarth": {
+  "id": "WildEarth.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-60d4edddb2fdec002c141135"
+ },
+ "Wonder": {
+  "id": "Wonder.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-5f74cf83ffbe690040689f4d"
+ },
+ "World War TV": {
+  "id": "WorldWarTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD1100001UI"
+ },
+ "Cricket Gold": {
+  "id": "CricketGold.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-65e0c8c6d899afe817b9d224"
+ },
+ "DAZN Ringside": {
+  "id": "DAZNRingside.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD30000038U"
+ },
+ "DP World Tour": {
+  "id": "DPWorldTour.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB5200001TM"
+ },
+ "Eurovision Sport": {
+  "id": "EurovisionSport.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3800003OS"
+ },
+ "FIFA+": {
+  "id": "FIFA.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD1100008YW"
+ },
+ "FUEL TV": {
+  "id": "FUELTV.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-62ffc5cfa6cad6f2991745c2"
+ },
+ "Glory Kickboxing": {
+  "id": "GloryKickboxing.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-63f914bffe2c3d32e1a7929f"
+ },
+ "Man City 24/7": {
+  "id": "ManCity247.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-6aa9c4a3083227098739435b"
+ },
+ "MUTV": {
+  "id": "MUTV.gtv",
+  "fuente": "UK1",
+  "origen": "MUTV.HD.uk"
+ },
+ "NASCAR": {
+  "id": "NASCAR.gtv",
+  "fuente": "US2",
+  "origen": "NASCAR.Channel.us2"
+ },
+ "PFL MMA": {
+  "id": "PFLMMA.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-643f0ecd76de2b4015ae6c01"
+ },
+ "Racer Select": {
+  "id": "RacerSelect.gtv",
+  "fuente": "PLEX1",
+  "origen": "plex.tv.RACER.Select.plex"
+ },
+ "Rally TV": {
+  "id": "RallyTV.gtv",
+  "fuente": "mjh_PlutoTV_gb",
+  "origen": "696e024a7e92438c27a425a8"
+ },
+ "Real Madrid TV English": {
+  "id": "RealMadridTVEnglish.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB3800010LT"
+ },
+ "Red Bull TV": {
+  "id": "RedBullTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD2300003IK"
+ },
+ "RugbyPass TV": {
+  "id": "RugbyPassTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GB330000144"
+ },
+ "Strongman Champions League": {
+  "id": "StrongmanChampionsLeague.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBC90001089"
+ },
+ "talkSPORT": {
+  "id": "talkSPORT.gtv",
+  "fuente": "UK1",
+  "origen": "talkSPORT.uk"
+ },
+ "Tennis Channel": {
+  "id": "TennisChannel.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBA33000529G"
+ },
+ "TNA Wrestling Channel": {
+  "id": "TNAWrestlingChannel.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-606605549dbfca002d2ae873"
+ },
+ "World Billiards TV": {
+  "id": "WorldBilliardsTV.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-68b9f334fc12601028c5651e"
+ },
+ "World of Freesports": {
+  "id": "WorldofFreesports.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "UK:.World.of.Freesports.be"
+ },
+ "World Surf League 24/7": {
+  "id": "WorldSurfLeague247.gtv",
+  "fuente": "mjh_Plex_gb",
+  "origen": "64305451fc3be5947773c339-652875586425fdb1f32d2169"
+ },
+ "Pop": {
+  "id": "Pop.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBC430000128"
+ },
+ "Tiny Pop": {
+  "id": "TinyPop.gtv",
+  "fuente": "mjh_SamsungTVPlus_gb",
+  "origen": "GBBD3200003T6"
+ },
+ "BFM TV": {
+  "id": "BFMTV.gtv",
+  "fuente": "FR1",
+  "origen": "BFM.TV.fr"
+ },
+ "Africa 24": {
+  "id": "Africa24.gtv",
+  "fuente": "FR1",
+  "origen": "Africa.24.fr"
+ },
+ "Africanews French": {
+  "id": "AfricanewsFrench.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "FR:.Africanews.be"
+ },
+ "BFM Business": {
+  "id": "BFMBusiness.gtv",
+  "fuente": "FR1",
+  "origen": "BFM.Business.fr"
+ },
+ "BFM2": {
+  "id": "BFM2.gtv",
+  "fuente": "FR1",
+  "origen": "BFM2.fr"
+ },
+ "CGTN Français": {
+  "id": "CGTNFrancais.gtv",
+  "fuente": "FR1",
+  "origen": "CGTN-Français.fr"
+ },
+ "Euronews Français": {
+  "id": "EuronewsFrancais.gtv",
+  "fuente": "FR1",
+  "origen": "Euronews.fr"
+ },
+ "France 24 Français": {
+  "id": "France24Francais.gtv",
+  "fuente": "FR1",
+  "origen": "France.24.fr"
+ },
+ "i24NEWS French": {
+  "id": "i24NEWSFrench.gtv",
+  "fuente": "FR1",
+  "origen": "i24.news.fr"
+ },
+ "Tech & Co": {
+  "id": "TechCo.gtv",
+  "fuente": "FR1",
+  "origen": "TECH.and.CO.fr"
+ },
+ "TV5 Monde Info": {
+  "id": "TV5MondeInfo.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR1800005X0"
+ },
+ "100% Comedy": {
+  "id": "100Comedy.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR3600003DS"
+ },
+ "750g TV": {
+  "id": "750gTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBD4100002R7"
+ },
+ "Ça Chauffe en Cuisine": {
+  "id": "CaChauffeenCuisine.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR34000032F"
+ },
+ "FilmRise Séries": {
+  "id": "FilmRiseSeries.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "FR:.FilmRise.Séries.be"
+ },
+ "Frequence Novelas": {
+  "id": "FrequenceNovelas.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBC800001X0"
+ },
+ "Les Secrets de Nos Régions": {
+  "id": "LesSecretsdeNosRegions.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBD410000436"
+ },
+ "RMC Life": {
+  "id": "RMCLife.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR4000003O1"
+ },
+ "Sony One Favoris": {
+  "id": "SonyOneFavoris.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR300011G9"
+ },
+ "Sony One Hits Comedie": {
+  "id": "SonyOneHitsComedie.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR300009JQ"
+ },
+ "TV Monaco": {
+  "id": "TVMonaco.gtv",
+  "fuente": "FR1",
+  "origen": "TV.MONACO.fr"
+ },
+ "TV5 Monde Europe": {
+  "id": "TV5Monde.TV",
+  "fuente": "tdt",
+  "origen": "TV5Monde.TV"
+ },
+ "Wasabi": {
+  "id": "Wasabi.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBD41000051L"
+ },
+ "Allociné": {
+  "id": "Allocine.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBD3900001QP"
+ },
+ "Ciné Nanar": {
+  "id": "CineNanar.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBB39000020C"
+ },
+ "Comédies - Rakuten TV": {
+  "id": "ComediesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR26000068C"
+ },
+ "Drames - Rakuten TV": {
+  "id": "DramesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR2600005LH"
+ },
+ "Films d'Action - Rakuten TV": {
+  "id": "FilmsdActionRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR2600002X9"
+ },
+ "Films Romantiques - Rakuten TV": {
+  "id": "FilmsRomantiquesRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR2600003OZ"
+ },
+ "Grjngo - Films de Western": {
+  "id": "GrjngoFilmsdeWestern.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR900003DP"
+ },
+ "Runtime": {
+  "id": "Runtime.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBB50000016B"
+ },
+ "Top Films - Rakuten TV": {
+  "id": "TopFilmsRakutenTV.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR2600007CB"
+ },
+ "Top Sci-Fi": {
+  "id": "TopSciFi.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR4600001FK"
+ },
+ "BBC Earth": {
+  "id": "BBCEarth.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR3200001NQ"
+ },
+ "Crime Scene TV France": {
+  "id": "CrimeSceneTVFrance.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "FR:.Crime.Scene.TV.be"
+ },
+ "Enquetes de choc": {
+  "id": "Enquetesdechoc.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBC90000220"
+ },
+ "Homicide": {
+  "id": "Homicide.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBB49000033R"
+ },
+ "Into Crime": {
+  "id": "IntoCrime.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR300032ZK"
+ },
+ "Les Détectives": {
+  "id": "LesDetectives.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "FR:.Les.Détectives.be"
+ },
+ "Love Crime & History": {
+  "id": "LoveCrimeHistory.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBD43000016D"
+ },
+ "Monstres & Creatures TV": {
+  "id": "MonstresCreaturesTV.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "FR:.Monstres.&.Creatures.TV.be"
+ },
+ "NatureTime France": {
+  "id": "NatureTimeFrance.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBB4900002D4"
+ },
+ "RMC Decouverte": {
+  "id": "RMCDecouverte.gtv",
+  "fuente": "FR1",
+  "origen": "RMC.Découverte.fr"
+ },
+ "RMC Meca": {
+  "id": "RMCMeca.gtv",
+  "fuente": "FR1",
+  "origen": "RMC.Mecanic..fr"
+ },
+ "RMC Story": {
+  "id": "RMCStory.gtv",
+  "fuente": "FR1",
+  "origen": "RMC.STORY.fr"
+ },
+ "Travelxp": {
+  "id": "Travelxp.gtv",
+  "fuente": "RAKUTEN1",
+  "origen": "FR:.Travelxp.be"
+ },
+ "Voyages & Saveurs": {
+  "id": "VoyagesSaveurs.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR3600005C7"
+ },
+ "After Foot TV": {
+  "id": "AfterFootTV.gtv",
+  "fuente": "FR1",
+  "origen": "AFTER.FOOT.TV.fr"
+ },
+ "Billiard TV": {
+  "id": "BilliardTV.gtv",
+  "fuente": "PLEX1",
+  "origen": "plex.tv.Billiard.TV.plex"
+ },
+ "FIFA+ French": {
+  "id": "FIFAFrench.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBA3300037Y7"
+ },
+ "INTER 24/7": {
+  "id": "INTER247.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR3100002MQ"
+ },
+ "MotorRacing": {
+  "id": "MotorRacing.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FR900002B4"
+ },
+ "World Poker Tour": {
+  "id": "WorldPokerTour.gtv",
+  "fuente": "mjh_SamsungTVPlus_fr",
+  "origen": "FRBD2900001M3"
+ }
+}
